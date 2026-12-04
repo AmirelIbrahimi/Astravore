@@ -11,7 +11,7 @@ $moonsigns = array(
 	array( 'name' => 'Waning Crescent', 'class' => 'waning-crescent',  'points' => '2' ),
 	array( 'name' => 'New Moon',        'class' => 'new',              'points' => '?' ),
 );
-
+// change the amount of posts shown at the bottom here
 $latest = new WP_Query( array(
 	'post_type'           => 'post',
 	'posts_per_page'      => 3,
@@ -37,6 +37,8 @@ get_header();
 	</section>
 
 	<section id="intro" class="section intro reveal">
+		<?php get_template_part( 'template-parts/moon-today' ); ?>
+
 		<?php if ( is_page() && have_posts() ) : the_post(); ?>
 			<h2 class="section__title"><?php the_title(); ?></h2>
 			<div class="intro__text">

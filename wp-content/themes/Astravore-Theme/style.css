@@ -312,6 +312,36 @@ h3 {
 	list-style: none;
 }
 
+/* Tonight's moon, filled by the API. */
+.moon-today {
+	margin: 0 auto 4rem;
+	max-width: 34rem;
+	padding: 1.5rem;
+	border: 1px solid var(--line);
+	background: var(--bg-raised);
+	text-align: center;
+}
+
+.moon-today p {
+	margin: 0;
+}
+
+.moon-today__label,
+.moon-today__details {
+	font-size: 0.72rem;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+	color: var(--gold);
+}
+
+.moon-today .moon-today__phase {
+	margin: 0.5rem 0;
+	font-family: var(--font-display);
+	font-size: 1.6rem;
+	color: var(--moon);
+	text-shadow: 0 0 2rem rgba(223, 230, 242, 0.35);
+}
+
 .moons__link {
 	display: flex;
 	flex-direction: column;

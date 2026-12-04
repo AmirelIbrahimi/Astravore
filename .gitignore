@@ -23,6 +23,7 @@ local-xdebuginfo.php
 /wp-content/cache/
 /wp-content/plugins/*
 !/wp-content/plugins/index.php
+!/wp-content/plugins/astravore-moon/
 /wp-content/themes/twenty*/
 
 # Logs and dependencies
